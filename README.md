@@ -39,9 +39,7 @@ Este repositorio contiene el seguimiento y la organización de las actividades a
 
 | ID | Tarea / Descripción | Fecha de Entrega | Estado |
 | :--- | :--- | :---: | :---: |
-| **#987** | Construir un *jail/challenge* | `06/11/2026` |  
-
- |
+| **#987** | Construir un *jail/challenge* | `06/11/2026` ||
 | **#986** | Crear un menú en Bash con los 18 scripts | `13/11/2026` | ⬜ Pendiente |
 | **#985** | Realizar en Python una herramienta que permita interactuar con el módulo `os` (`so`) | `20/11/2026` | ⬜ Pendiente |
 | **#982** | Crear un GIF que explique algún concepto | `20/11/2026` | ⬜ Pendiente |
@@ -50,4 +48,4 @@ Este repositorio contiene el seguimiento y la organización de las actividades a
 | **#983** | Investigar sobre X11 en Linux, GNOME, KDE y XFCE | `27/11/2026` | ⬜ Pendiente |
 | **#984** | Compilar Linux siguiendo la guía de [Linux From Scratch](https://www.linuxfromscratch.org/) | `30/11/2026` | ⬜ Pendiente |
 | **#980** | Crear un juego en Bash | `30/11/2026` |    |
-| **#978** | Ejercicios `EASY` / `INTERMEDIATE` / `DIFFICULT` | `30/11/2026` | 
+| **#978** | Ejercicios `EASY` / `INTERMEDIATE` / `DIFFICULT` | `30/11/2026` | |
