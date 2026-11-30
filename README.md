@@ -27,3 +27,27 @@
 | ⬜ | **#990** | Realizar una investigación de la unidad 1 | 📅 16/10 | <img width="1907" height="1007" alt="Screenshot 2026-10-27 175157" src="https://github.com/user-attachments/assets/47bc61de-69ba-4d6d-87b4-6e81a32d9228" />|
 | ⬜ | **#989** | Realizar el módulo *Linux Fundamentals* de TryHackMe | 📅 23/10 | <img width="1914" height="1007" alt="Screenshot 2026-10-27 174733" src="https://github.com/user-attachments/assets/8e7d154a-089f-4e6f-a476-2813ac161be9" />|
 | ⬜ | **#988** | Realizar el módulo *Windows Fundamentals* de TryHackMe | 📅 23/10 | <img width="1919" height="1022" alt="Screenshot 2026-10-27 174714" src="https://github.com/user-attachments/assets/a51f1eeb-88eb-4109-8b97-fc3feb32eef3" />|
+
+
+# 📚 Tareas para el 3er Parcial
+
+Este repositorio contiene el seguimiento y la organización de las actividades asignadas para el **tercer parcial**.
+
+---
+
+## 📋 Lista de Tareas y Fechas de Entrega
+
+| ID | Tarea / Descripción | Fecha de Entrega | Estado |
+| :--- | :--- | :---: | :---: |
+| **#987** | Construir un *jail/challenge* | `06/11/2026` |  
+
+ |
+| **#986** | Crear un menú en Bash con los 18 scripts | `13/11/2026` | ⬜ Pendiente |
+| **#985** | Realizar en Python una herramienta que permita interactuar con el módulo `os` (`so`) | `20/11/2026` | ⬜ Pendiente |
+| **#982** | Crear un GIF que explique algún concepto | `20/11/2026` | ⬜ Pendiente |
+| **#981** | Realizar un script en Bash que desglose las características de un archivo | `20/11/2026` | ⬜ Pendiente |
+| **#979** | Subir logo en repositorio de diapositivas | `20/11/2026` | ⬜ Pendiente |
+| **#983** | Investigar sobre X11 en Linux, GNOME, KDE y XFCE | `27/11/2026` | ⬜ Pendiente |
+| **#984** | Compilar Linux siguiendo la guía de [Linux From Scratch](https://www.linuxfromscratch.org/) | `30/11/2026` | ⬜ Pendiente |
+| **#980** | Crear un juego en Bash | `30/11/2026` |    |
+| **#978** | Ejercicios `EASY` / `INTERMEDIATE` / `DIFFICULT` | `30/11/2026` | 
